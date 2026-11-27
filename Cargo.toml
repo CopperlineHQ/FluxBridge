@@ -12,7 +12,6 @@ repository = "https://github.com/CopperlineHQ/FluxBridge"
 readme = "README.md"
 keywords = ["amiga", "floppy", "flux", "greaseweazle", "drawbridge"]
 categories = ["hardware-support", "encoding"]
-publish = false
 
 [features]
 default = ["drawbridge", "greaseweazle", "supercard-pro", "direct-ftdi"]
